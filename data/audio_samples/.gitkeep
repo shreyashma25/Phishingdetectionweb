@@ -1,0 +1,4 @@
+# Place test audio files here (.wav, .mp3, .flac, .ogg)
+# For hackathon testing, record a short voice clip on your phone and drop it here.
+# For real model training, download ASVspoof 2019 LA partition from:
+# https://datashare.ed.ac.uk/handle/10283/3336

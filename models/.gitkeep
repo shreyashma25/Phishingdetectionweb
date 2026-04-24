@@ -1,0 +1,2 @@
+# This folder stores trained model files (.pkl)
+# phishing_model.pkl is auto-generated when you run: python backend/phishing_model.py

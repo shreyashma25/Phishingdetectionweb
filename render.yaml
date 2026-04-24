@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: deep-shield-api
+    runtime: python
+    region: singapore          # closest to India for low latency demo
+    plan: free
+    buildCommand: |
+      pip install -r requirements.txt
+      python backend/phishing_model.py
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+    autoDeploy: true
+    healthCheckPath: /health
